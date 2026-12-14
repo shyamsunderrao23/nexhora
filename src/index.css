@@ -1,0 +1,128 @@
+@import "tailwindcss";
+
+/*
+ * Strict Locked Color Palette
+ * Disables default Tailwind colors so ONLY the 7 approved colors can be used.
+ */
+@theme {
+  --color-*: initial;
+  --color-transparent: transparent;
+  --color-current: currentColor;
+
+  --color-pure-white: #FFFFFF;
+  --color-warm-offwhite: #FFF9F2;
+  --color-civic-brown: #3E2723;
+  --color-charcoal-umber: #4E342E;
+  --color-saffron-orange: #E65100;
+  --color-warm-amber: #F57C00;
+  --color-soft-sand: #D7CCC8;
+
+  --font-display: 'Anton', Impact, 'Arial Narrow', sans-serif;
+  --font-sans: 'Inter', system-ui, -apple-system, sans-serif;
+}
+
+@layer base {
+  html,
+  body {
+    scroll-behavior: smooth;
+    background-color: var(--color-warm-offwhite);
+    color: var(--color-charcoal-umber);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4,
+  h5,
+  h6 {
+    color: var(--color-civic-brown);
+  }
+}
+
+@keyframes word-reveal {
+  0% {
+    opacity: 0;
+    transform: translateY(36%);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes letter-reveal {
+  0% {
+    opacity: 0;
+    transform: translateY(32%);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes draw-sketch {
+  0% {
+    opacity: 0;
+    stroke-dashoffset: 101;
+  }
+  3% {
+    opacity: 1;
+    stroke-dashoffset: 99;
+  }
+  100% {
+    opacity: 1;
+    stroke-dashoffset: 0;
+  }
+}
+
+.animate-word-reveal {
+  will-change: transform, opacity;
+  animation: word-reveal 0.65s cubic-bezier(0.16, 1, 0.3, 1) both;
+}
+
+.animate-letter-reveal {
+  will-change: transform, opacity;
+  animation: letter-reveal 0.85s cubic-bezier(0.16, 1, 0.3, 1) both;
+}
+
+.animate-circle-sketch {
+  stroke-dasharray: 101;
+  stroke-dashoffset: 101;
+  animation: draw-sketch 0.9s cubic-bezier(0.22, 1, 0.36, 1) 0.95s both;
+}
+
+.animate-underline-sketch {
+  stroke-dasharray: 101;
+  stroke-dashoffset: 101;
+  animation: draw-sketch 0.75s cubic-bezier(0.22, 1, 0.36, 1) 1.2s both;
+}
+
+@keyframes contact-marquee {
+  0% {
+    transform: translateX(0);
+  }
+  100% {
+    transform: translateX(-50%);
+  }
+}
+
+.animate-contact-marquee {
+  animation: contact-marquee 18s linear infinite;
+}
+
+@keyframes fact-progress {
+  from {
+    transform: scaleX(0);
+  }
+  to {
+    transform: scaleX(1);
+  }
+}
+
+.animate-fact-progress {
+  transform-origin: left;
+  animation: fact-progress 4.2s linear forwards;
+}
