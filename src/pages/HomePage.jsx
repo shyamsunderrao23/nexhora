@@ -89,12 +89,12 @@ function HomePage() {
   }, [])
 
   return (
-    <div className="bg-warm-offwhite">
+    <div className="bg-pure-black">
       {/* Section 1: Above-the-Fold Poster Hero */}
       <section
         id="home"
         ref={sectionRef}
-        className="flex h-[calc(100svh-88px)] min-h-[520px] w-full items-center justify-center overflow-hidden bg-warm-offwhite px-3 py-2 sm:px-6"
+        className="flex h-[calc(100svh-88px)] min-h-[520px] w-full items-center justify-center overflow-hidden bg-pure-black px-3 py-2 sm:px-6"
       >
         <div
           ref={containerRef}
@@ -103,7 +103,7 @@ function HomePage() {
           {/* Top Line — each word enters one by one slowly */}
           <p
             ref={topLineRef}
-            className="font-display relative z-10 mx-auto flex w-[96%] flex-nowrap items-center justify-between whitespace-nowrap text-[9.7vw] leading-[0.94] tracking-[0.01em] text-civic-brown uppercase sm:w-[95%]"
+            className="font-display relative z-10 mx-auto flex w-[96%] flex-nowrap items-center justify-between whitespace-nowrap text-[9.7vw] leading-[0.94] tracking-[0.01em] text-pure-white uppercase sm:w-[95%]"
           >
             <span
               style={{ animationDelay: '100ms' }}
@@ -126,7 +126,7 @@ function HomePage() {
                 viewBox="0 0 260 150"
                 fill="none"
                 preserveAspectRatio="none"
-                className="pointer-events-none absolute -inset-x-[14%] -inset-y-[22%] z-20 h-[144%] w-[128%] text-civic-brown"
+                className="pointer-events-none absolute -inset-x-[14%] -inset-y-[22%] z-20 h-[144%] w-[128%] text-pure-white"
               >
                 <path
                   pathLength={100}
@@ -161,7 +161,7 @@ function HomePage() {
                 viewBox="0 0 360 28"
                 fill="none"
                 preserveAspectRatio="none"
-                className="pointer-events-none absolute -right-[4%] -bottom-[10%] -left-[2%] z-20 h-[0.22em] w-[106%] text-civic-brown"
+                className="pointer-events-none absolute -right-[4%] -bottom-[10%] -left-[2%] z-20 h-[0.22em] w-[106%] text-pure-white"
               >
                 <path
                   pathLength={100}
@@ -195,7 +195,7 @@ function HomePage() {
             <span
               ref={heroWordRef}
               aria-label="HEROES"
-              className="font-display inline-flex items-baseline justify-center text-[30vw] leading-[0.84] tracking-[-0.01em] whitespace-nowrap text-saffron-orange uppercase [text-shadow:0_0_28px_rgba(245,124,0,0.28)]"
+              className="font-display inline-flex items-baseline justify-center text-[30vw] leading-[0.84] tracking-[-0.01em] whitespace-nowrap text-warm-amber uppercase [text-shadow:0_0_32px_rgba(245,124,0,0.35)]"
             >
               {HERO_LETTERS.map((letter, index) => (
                 <span

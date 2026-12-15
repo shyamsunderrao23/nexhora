@@ -14,7 +14,7 @@ function SocialIconButton({ label, href, children }) {
       target="_blank"
       rel="noreferrer"
       aria-label={label}
-      className="inline-flex h-12 w-12 items-center justify-center rounded-full border border-soft-sand bg-pure-white text-civic-brown transition-colors hover:border-saffron-orange hover:bg-saffron-orange hover:text-pure-white"
+      className="inline-flex h-12 w-12 items-center justify-center rounded-full border border-pure-white/25 bg-pure-black text-pure-white transition-colors hover:border-saffron-orange hover:bg-saffron-orange hover:text-pure-white"
     >
       {children}
     </a>
@@ -108,11 +108,11 @@ function AboutSection({ isStandalone = false }) {
   }
 
   return (
-    <div id="about" className="w-full scroll-mt-16 bg-warm-offwhite">
+    <div id="about" className="w-full scroll-mt-16 bg-pure-black">
       <div className="w-full space-y-16 px-3 py-10 sm:px-6 lg:space-y-20 lg:py-14">
         {/* Section 1: Meet the Minds Behind the Work */}
         <section className="space-y-8">
-          <div className="flex flex-col justify-between gap-6 border-b border-soft-sand pb-8 sm:flex-row sm:items-start">
+          <div className="flex flex-col justify-between gap-6 border-b border-pure-white/20 pb-8 sm:flex-row sm:items-start">
             <AnimatedTitle
               as={isStandalone ? 'h1' : 'h2'}
               line1={ABOUT_DATA.headingLine1}
@@ -154,7 +154,7 @@ function AboutSection({ isStandalone = false }) {
 
           <div className="grid gap-6 lg:grid-cols-12 lg:items-stretch">
             {/* Left Featured Visual — matches exact right column height on desktop */}
-            <div className="relative overflow-hidden rounded-2xl border border-soft-sand bg-pure-white lg:col-span-5">
+            <div className="relative overflow-hidden rounded-2xl border border-pure-white/20 bg-pure-black lg:col-span-5">
               <img
                 src="/images/about-hero.jpg"
                 alt="Minimalist studio showcase representing speed and craft"
@@ -165,14 +165,14 @@ function AboutSection({ isStandalone = false }) {
             {/* Right Editorial Intro & Bento Metrics */}
             <div className="flex flex-col gap-6 lg:col-span-7">
               <div className="space-y-4">
-                <p className="text-justify indent-10 text-xl leading-snug font-medium tracking-tight text-civic-brown sm:indent-16 sm:text-2xl">
+                <p className="text-justify indent-10 text-xl leading-snug font-medium tracking-tight text-pure-white sm:indent-16 sm:text-2xl">
                   {ABOUT_DATA.intro}
                 </p>
                 <div className="flex flex-wrap gap-2 pt-1">
                   {ABOUT_DATA.pillars.map((pillar) => (
                     <span
                       key={pillar}
-                      className="rounded-full border border-soft-sand bg-pure-white px-3.5 py-1 text-xs font-medium text-charcoal-umber"
+                      className="rounded-full border border-pure-white/20 bg-pure-black px-3.5 py-1 text-xs font-medium text-pure-white/85"
                     >
                       {pillar}
                     </span>
@@ -181,17 +181,17 @@ function AboutSection({ isStandalone = false }) {
               </div>
 
               {/* Team Avatar Strip */}
-              <div className="flex flex-wrap items-center justify-end gap-4 border-t border-soft-sand pt-5">
+              <div className="flex flex-wrap items-center justify-end gap-4 border-t border-pure-white/15 pt-5">
                 <div className="flex items-center -space-x-2">
                   {ABOUT_DATA.team.map((member) => (
                     <img
                       key={member.name}
                       src={member.image}
                       alt={member.name}
-                      className="h-9 w-9 rounded-full border-2 border-warm-offwhite object-cover"
+                      className="h-9 w-9 rounded-full border-2 border-pure-black object-cover"
                     />
                   ))}
-                  <span className="inline-flex h-9 w-9 items-center justify-center rounded-full border-2 border-warm-offwhite bg-civic-brown text-xs font-bold text-pure-white">
+                  <span className="inline-flex h-9 w-9 items-center justify-center rounded-full border-2 border-pure-black bg-saffron-orange text-xs font-bold text-pure-white">
                     12
                   </span>
                 </div>
@@ -199,22 +199,22 @@ function AboutSection({ isStandalone = false }) {
 
               {/* Bottom 2-Card Bento Row */}
               <div className="mt-auto grid gap-4 sm:grid-cols-2">
-                {/* Trusted Partners Card */}
-                <div className="flex flex-col justify-between rounded-2xl border border-soft-sand bg-pure-white p-6">
+                {/* Trusted Partners Card — Crisp Pure White Surface */}
+                <div className="flex flex-col justify-between rounded-2xl border border-pure-white bg-pure-white p-6">
                   <div>
-                    <p className="text-4xl font-bold tracking-tight tabular-nums text-civic-brown">
+                    <p className="text-4xl font-bold tracking-tight tabular-nums text-pure-black">
                       {partnerDisplayCount}
                       {ABOUT_DATA.partnerSuffix}
                     </p>
-                    <p className="mt-1 text-xs font-medium text-charcoal-umber">
+                    <p className="mt-1 text-xs font-medium text-pure-black/75">
                       {ABOUT_DATA.partnerLabel}
                     </p>
 
-                    <div className="mt-6 grid grid-cols-3 gap-x-3 gap-y-3 border-t border-soft-sand pt-4">
+                    <div className="mt-6 grid grid-cols-3 gap-x-3 gap-y-3 border-t border-pure-black/15 pt-4">
                       {ABOUT_DATA.partners.map((partner) => (
                         <span
                           key={partner}
-                          className="truncate text-xs font-semibold tracking-wide text-charcoal-umber"
+                          className="truncate text-xs font-semibold tracking-wide text-pure-black/80"
                         >
                           {partner}
                         </span>
@@ -238,12 +238,12 @@ function AboutSection({ isStandalone = false }) {
                 {/* Interactive Auto-Counting & Auto-Advancing Fact Card */}
                 <div
                   ref={factCardRef}
-                  className="flex min-h-[260px] flex-col justify-between rounded-2xl border border-soft-sand bg-civic-brown p-6 text-pure-white"
+                  className="flex min-h-[260px] flex-col justify-between rounded-2xl border border-pure-white/20 bg-pure-black p-6 text-pure-white"
                 >
                   <div>
                     <div className="flex items-center justify-between text-xs font-medium">
-                      <span className="text-warm-offwhite">Nexhora Fact</span>
-                      <span className="font-mono text-soft-sand">{activeFact.code}</span>
+                      <span className="text-pure-white/85">Nexhora Fact</span>
+                      <span className="font-mono text-warm-amber">{activeFact.code}</span>
                     </div>
 
                     <div
@@ -262,7 +262,7 @@ function AboutSection({ isStandalone = false }) {
                             aria-selected={isActive}
                             aria-label={`Show fact ${fact.code}`}
                             onClick={() => handleSelectFact(idx)}
-                            className="relative h-1.5 overflow-hidden rounded-full bg-charcoal-umber transition-colors hover:bg-warm-amber cursor-pointer"
+                            className="relative h-1.5 overflow-hidden rounded-full bg-pure-white/20 transition-colors hover:bg-warm-amber cursor-pointer"
                           >
                             {isCompleted && (
                               <span className="block h-full w-full rounded-full bg-saffron-orange" />
@@ -284,7 +284,7 @@ function AboutSection({ isStandalone = false }) {
                       {displayCount}
                       {activeFact.suffix}
                     </p>
-                    <p className="mt-2 text-xs leading-relaxed text-warm-offwhite">
+                    <p className="mt-2 text-xs leading-relaxed text-pure-white/75">
                       {activeFact.caption}
                     </p>
                   </div>
@@ -294,16 +294,16 @@ function AboutSection({ isStandalone = false }) {
           </div>
         </section>
 
-        {/* Section 2: Why Choose Us Dark Block (#3E2723 Deep Civic Brown) */}
+        {/* Section 2: Why Choose Us Black & White Frame */}
         <section
           id="why-choose-us"
-          className="scroll-mt-20 rounded-3xl bg-civic-brown p-7 text-pure-white sm:p-10 lg:p-12"
+          className="scroll-mt-20 rounded-3xl border border-pure-white/20 bg-pure-black p-7 text-pure-white sm:p-10 lg:p-12"
         >
           <div className="grid gap-10 lg:grid-cols-12 lg:items-start">
             {/* Left Intro & Brand Book Visual */}
             <div className="flex flex-col justify-between gap-6 lg:col-span-5">
               <div>
-                <p className="font-display text-2xl tracking-wide text-soft-sand uppercase sm:text-3xl">
+                <p className="font-display text-2xl tracking-wide text-pure-white/70 uppercase sm:text-3xl">
                   {ABOUT_DATA.whyChooseEyebrow}
                 </p>
 
@@ -313,7 +313,7 @@ function AboutSection({ isStandalone = false }) {
                   className="font-display mt-3 text-4xl leading-[0.98] tracking-wide text-pure-white uppercase sm:text-5xl lg:text-6xl"
                 />
 
-                <p className="mt-4 max-w-sm text-sm leading-relaxed text-soft-sand">
+                <p className="mt-4 max-w-sm text-sm leading-relaxed text-pure-white/75">
                   {ABOUT_DATA.whyChooseCopy}
                 </p>
 
@@ -330,7 +330,7 @@ function AboutSection({ isStandalone = false }) {
                 </Button>
               </div>
 
-              <div className="overflow-hidden rounded-2xl border border-charcoal-umber bg-charcoal-umber">
+              <div className="overflow-hidden rounded-2xl border border-pure-white/20 bg-pure-black">
                 <img
                   src="/images/about-brandbook.jpg"
                   alt="Editorial typography and color system book"
@@ -340,20 +340,20 @@ function AboutSection({ isStandalone = false }) {
             </div>
 
             {/* Right Numbered Reasons Rows */}
-            <div className="divide-y divide-charcoal-umber border-y border-charcoal-umber lg:col-span-7">
+            <div className="divide-y divide-pure-white/15 border-y border-pure-white/15 lg:col-span-7">
               {ABOUT_DATA.whyChooseItems.map((item) => (
                 <div
                   key={item.number}
                   className="group flex items-start gap-6 py-7 transition-colors sm:gap-10"
                 >
-                  <span className="mt-2 font-mono text-xs font-semibold text-saffron-orange">
+                  <span className="mt-2 font-mono text-xs font-semibold text-warm-amber">
                     {item.number}
                   </span>
                   <div>
                     <h3 className="text-2xl font-medium tracking-tight text-pure-white transition-colors group-hover:text-warm-amber sm:text-3xl">
                       {item.title}
                     </h3>
-                    <p className="mt-2 max-w-lg text-sm leading-relaxed text-soft-sand">
+                    <p className="mt-2 max-w-lg text-sm leading-relaxed text-pure-white/75">
                       {item.description}
                     </p>
                   </div>
@@ -365,12 +365,12 @@ function AboutSection({ isStandalone = false }) {
 
         {/* Section 3: People Behind Creativity */}
         <section className="space-y-8 pb-6">
-          <div className="flex flex-col justify-between gap-4 border-b border-soft-sand pb-8 sm:flex-row sm:items-end">
+          <div className="flex flex-col justify-between gap-4 border-b border-pure-white/20 pb-8 sm:flex-row sm:items-end">
             <AnimatedTitle
               line1={ABOUT_DATA.teamTitleTop}
               line2={ABOUT_DATA.teamTitleBottom}
             />
-            <p className="max-w-xs text-sm leading-relaxed text-charcoal-umber sm:text-right">
+            <p className="max-w-xs text-sm leading-relaxed text-pure-white/75 sm:text-right">
               {ABOUT_DATA.teamSubtitle}
             </p>
           </div>
@@ -378,15 +378,15 @@ function AboutSection({ isStandalone = false }) {
           <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
             {ABOUT_DATA.team.map((member) => (
               <article key={member.name} className="group">
-                <div className="aspect-[3/4] overflow-hidden rounded-2xl border border-soft-sand bg-pure-white">
+                <div className="aspect-[3/4] overflow-hidden rounded-2xl border border-pure-white/20 bg-pure-black">
                   <img
                     src={member.image}
                     alt={member.name}
                     className="h-full w-full object-cover transition-transform duration-500 group-hover:scale-105"
                   />
                 </div>
-                <h3 className="mt-3.5 text-base font-bold text-civic-brown">{member.name}</h3>
-                <p className="text-sm text-charcoal-umber">{member.role}</p>
+                <h3 className="mt-3.5 text-base font-bold text-pure-white">{member.name}</h3>
+                <p className="text-sm text-pure-white/70">{member.role}</p>
               </article>
             ))}
           </div>

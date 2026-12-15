@@ -11,12 +11,12 @@ function ProcessSection() {
   return (
     <section
       id="our-process"
-      className="w-full scroll-mt-16 bg-warm-offwhite px-3 pt-4 pb-16 sm:px-6 lg:pb-24"
+      className="w-full scroll-mt-16 bg-pure-black px-3 pt-4 pb-16 sm:px-6 lg:pb-24"
     >
       <div className="w-full space-y-10 pt-6">
         {/* Header Row with Eyebrow above Title and Divider below */}
-        <div className="space-y-4 border-b border-soft-sand pb-8">
-          <p className="font-display text-2xl tracking-wide text-civic-brown uppercase sm:text-3xl">
+        <div className="space-y-4 border-b border-pure-white/20 pb-8">
+          <p className="font-display text-2xl tracking-wide text-pure-white/75 uppercase sm:text-3xl">
             {OUR_PROCESS_DATA.eyebrow}
           </p>
 
@@ -26,7 +26,7 @@ function ProcessSection() {
               line2={OUR_PROCESS_DATA.titleBottom}
             />
 
-            <p className="max-w-sm text-sm leading-relaxed text-charcoal-umber sm:text-right">
+            <p className="max-w-sm text-sm leading-relaxed text-pure-white/75 sm:text-right">
               {OUR_PROCESS_DATA.subtitle}
             </p>
           </div>
@@ -48,8 +48,8 @@ function ProcessSection() {
                   aria-pressed={isActive}
                   className={`group relative flex min-h-[380px] flex-col justify-between overflow-hidden rounded-3xl border text-left transition-all duration-700 ease-[cubic-bezier(0.22,1,0.36,1)] sm:min-h-[430px] cursor-pointer ${
                     isActive
-                      ? 'border-civic-brown bg-civic-brown text-pure-white lg:flex-[2.2]'
-                      : 'border-soft-sand bg-pure-white text-civic-brown hover:border-saffron-orange lg:flex-1'
+                      ? 'border-saffron-orange bg-pure-black text-pure-white lg:flex-[2.2]'
+                      : 'border-pure-white bg-pure-white text-pure-black hover:border-saffron-orange lg:flex-1'
                   }`}
                 >
                   {/* Active Expanded Image Layer (kept mounted for smooth cross-fade & zoom) */}
@@ -65,7 +65,7 @@ function ProcessSection() {
                     />
                     <div
                       aria-hidden="true"
-                      className="absolute inset-0 bg-gradient-to-t from-civic-brown via-civic-brown/55 to-civic-brown/35"
+                      className="absolute inset-0 bg-gradient-to-t from-pure-black via-pure-black/55 to-pure-black/35"
                     />
                     <span
                       aria-hidden="true"
@@ -81,7 +81,7 @@ function ProcessSection() {
                         }`}
                       >
                         <div>
-                          <p className="text-xs font-medium text-warm-offwhite">{step.label}</p>
+                          <p className="text-xs font-medium text-pure-white/80">{step.label}</p>
                           <h3 className="mt-1.5 text-2xl leading-tight font-semibold text-pure-white sm:text-3xl">
                             {step.titleTop}
                             <br />
@@ -103,8 +103,8 @@ function ProcessSection() {
                     }`}
                   >
                     <div>
-                      <p className="text-xs font-medium text-charcoal-umber">{step.label}</p>
-                      <h3 className="mt-2 text-xl leading-snug font-semibold text-civic-brown transition-colors group-hover:text-saffron-orange sm:text-2xl">
+                      <p className="text-xs font-medium text-pure-black/70">{step.label}</p>
+                      <h3 className="mt-2 text-xl leading-snug font-semibold text-pure-black transition-colors group-hover:text-saffron-orange sm:text-2xl">
                         {step.titleTop}
                         <br />
                         {step.titleBottom}
@@ -112,7 +112,7 @@ function ProcessSection() {
                     </div>
 
                     <div className="flex justify-end">
-                      <span className="text-5xl leading-none font-bold tracking-tight text-soft-sand transition-colors group-hover:text-saffron-orange sm:text-6xl">
+                      <span className="text-5xl leading-none font-bold tracking-tight text-pure-black/25 transition-colors group-hover:text-saffron-orange sm:text-6xl">
                         {step.number}
                       </span>
                     </div>
@@ -130,7 +130,7 @@ function ProcessSection() {
                 <div
                   key={step.number}
                   className={`h-0.5 rounded-full transition-all duration-700 ease-[cubic-bezier(0.22,1,0.36,1)] ${
-                    isActive ? 'flex-[2.2] bg-saffron-orange' : 'flex-1 bg-soft-sand'
+                    isActive ? 'flex-[2.2] bg-saffron-orange' : 'flex-1 bg-pure-white/25'
                   }`}
                 />
               )

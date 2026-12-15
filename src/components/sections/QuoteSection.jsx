@@ -9,12 +9,12 @@ function QuoteSection() {
     <section
       id="quote"
       aria-label="Studio Quote"
-      className="w-full bg-warm-offwhite px-3 pt-4 pb-16 sm:px-6 lg:pb-24"
+      className="w-full bg-pure-black px-3 pt-4 pb-16 sm:px-6 lg:pb-24"
     >
       <div className="mx-auto flex w-full flex-col items-center py-10 text-center sm:py-14 lg:py-16">
         <span
           aria-hidden="true"
-          className="font-display mb-3 text-6xl leading-none text-saffron-orange select-none sm:text-7xl"
+          className="font-display mb-3 text-6xl leading-none text-warm-amber select-none sm:text-7xl"
         >
           &ldquo;
         </span>
@@ -24,11 +24,11 @@ function QuoteSection() {
             as="p"
             line1={QUOTE_DATA.quoteTop}
             line2={QUOTE_DATA.quoteBottom}
-            className="font-display text-4xl leading-[0.98] tracking-wide text-civic-brown uppercase sm:text-6xl lg:text-[4.25rem]"
+            className="font-display text-4xl leading-[0.98] tracking-wide text-pure-white uppercase sm:text-6xl lg:text-[4.25rem]"
           />
         </blockquote>
 
-        <p className="mt-6 text-xs font-semibold tracking-[0.22em] text-charcoal-umber uppercase sm:text-sm">
+        <p className="mt-6 text-xs font-semibold tracking-[0.22em] text-pure-white/75 uppercase sm:text-sm">
           &mdash; {QUOTE_DATA.attribution}
         </p>
       </div>

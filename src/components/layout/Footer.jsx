@@ -16,8 +16,8 @@ const SOCIAL_LINKS = [
 ]
 
 /**
- * Editorial footer styled strictly with Deep Civic Brown (#3E2723),
- * Charcoal Umber (#4E342E), Civic Saffron Orange (#E65100), and Pure White (#FFFFFF).
+ * Editorial footer styled strictly with Pure Black (#000000),
+ * Pure White (#FFFFFF), and Orange (#E65100 / #F57C00).
  */
 function Footer() {
   const [newsletterEmail, setNewsletterEmail] = useState('')
@@ -66,12 +66,12 @@ function Footer() {
   }
 
   return (
-    <footer className="w-full bg-warm-offwhite px-3 pb-4 sm:px-6 sm:pb-6">
-      <div className="w-full overflow-hidden rounded-3xl bg-civic-brown px-6 pt-14 pb-8 text-pure-white sm:px-10 lg:px-14 lg:pt-20">
+    <footer className="w-full bg-pure-black px-3 pb-4 sm:px-6 sm:pb-6">
+      <div className="w-full overflow-hidden rounded-3xl border border-pure-white/20 bg-pure-black px-6 pt-14 pb-8 text-pure-white sm:px-10 lg:px-14 lg:pt-20">
         {/* Top CTA Banner */}
-        <div className="flex flex-col justify-between gap-8 border-b border-charcoal-umber pb-12 lg:flex-row lg:items-end">
+        <div className="flex flex-col justify-between gap-8 border-b border-pure-white/15 pb-12 lg:flex-row lg:items-end">
           <div className="space-y-4">
-            <p className="font-mono text-xs font-semibold tracking-widest text-soft-sand uppercase">
+            <p className="font-mono text-xs font-semibold tracking-widest text-warm-amber uppercase">
               LET&apos;S TALK
             </p>
 
@@ -96,7 +96,7 @@ function Footer() {
 
             <a
               href={`mailto:${PROFILE.email}`}
-              className="text-sm font-medium text-warm-offwhite transition-colors hover:text-warm-amber"
+              className="text-sm font-medium text-pure-white/80 transition-colors hover:text-warm-amber"
             >
               {PROFILE.email}
             </a>
@@ -123,7 +123,7 @@ function Footer() {
               />
             </a>
 
-            <p className="max-w-xs text-xs leading-relaxed text-soft-sand">
+            <p className="max-w-xs text-xs leading-relaxed text-pure-white/70">
               A creative studio turning brands into heroes across strategy, design, and React
               engineering.
             </p>
@@ -137,7 +137,7 @@ function Footer() {
               ) : (
                 <form
                   onSubmit={handleNewsletterSubmit}
-                  className="mt-2.5 flex max-w-xs items-center rounded-full border border-charcoal-umber bg-charcoal-umber p-1 pl-4"
+                  className="mt-2.5 flex max-w-xs items-center rounded-full border border-pure-white/25 bg-pure-white/5 p-1 pl-4"
                 >
                   <label htmlFor="footer-newsletter" className="sr-only">
                     Your email address
@@ -149,7 +149,7 @@ function Footer() {
                     value={newsletterEmail}
                     onChange={(event) => setNewsletterEmail(event.target.value)}
                     placeholder="Your email address"
-                    className="w-full bg-transparent text-xs text-pure-white placeholder:text-soft-sand focus:outline-none"
+                    className="w-full bg-transparent text-xs text-pure-white placeholder:text-pure-white/55 focus:outline-none"
                   />
                   <button
                     type="submit"
@@ -165,7 +165,7 @@ function Footer() {
 
           {/* Navigation Column */}
           <div className="space-y-3 lg:col-span-2">
-            <p className="font-mono text-xs font-semibold tracking-widest text-soft-sand uppercase">
+            <p className="font-mono text-xs font-semibold tracking-widest text-pure-white/55 uppercase">
               NAVIGATION
             </p>
             <ul className="space-y-2">
@@ -177,7 +177,7 @@ function Footer() {
                       event.preventDefault()
                       handleSectionClick(item.sectionId)
                     }}
-                    className="text-sm font-medium text-warm-offwhite transition-colors hover:text-warm-amber"
+                    className="text-sm font-medium text-pure-white/85 transition-colors hover:text-warm-amber"
                   >
                     {item.label}
                   </a>
@@ -186,7 +186,7 @@ function Footer() {
               <li>
                 <Link
                   to="/works"
-                  className="text-sm font-medium text-warm-offwhite transition-colors hover:text-warm-amber"
+                  className="text-sm font-medium text-pure-white/85 transition-colors hover:text-warm-amber"
                 >
                   All Works
                 </Link>
@@ -196,7 +196,7 @@ function Footer() {
 
           {/* Social Column */}
           <div className="space-y-3 lg:col-span-2">
-            <p className="font-mono text-xs font-semibold tracking-widest text-soft-sand uppercase">
+            <p className="font-mono text-xs font-semibold tracking-widest text-pure-white/55 uppercase">
               SOCIAL
             </p>
             <ul className="space-y-2">
@@ -206,7 +206,7 @@ function Footer() {
                     href={social.href}
                     target="_blank"
                     rel="noreferrer"
-                    className="text-sm font-medium text-warm-offwhite transition-colors hover:text-warm-amber"
+                    className="text-sm font-medium text-pure-white/85 transition-colors hover:text-warm-amber"
                   >
                     {social.label}
                   </a>
@@ -217,10 +217,10 @@ function Footer() {
 
           {/* Studio Info Column */}
           <div className="space-y-3 lg:col-span-3">
-            <p className="font-mono text-xs font-semibold tracking-widest text-soft-sand uppercase">
+            <p className="font-mono text-xs font-semibold tracking-widest text-pure-white/55 uppercase">
               STUDIO
             </p>
-            <div className="space-y-2 text-sm text-warm-offwhite">
+            <div className="space-y-2 text-sm text-pure-white/85">
               <p>{PROFILE.brandName} Creative Studio</p>
               <p>{PROFILE.location}</p>
               <p>+91 98765 43210</p>
@@ -242,14 +242,14 @@ function Footer() {
         >
           <p
             ref={wordmarkRef}
-            className="font-display inline-block text-[24vw] leading-[0.84] tracking-[0.02em] whitespace-nowrap text-charcoal-umber uppercase"
+            className="font-display inline-block text-[24vw] leading-[0.84] tracking-[0.02em] whitespace-nowrap text-pure-white/10 uppercase"
           >
             {PROFILE.brandName.toUpperCase()}
           </p>
         </div>
 
         {/* Bottom Legal / Copyright Bar */}
-        <div className="mt-6 flex flex-col justify-between gap-4 border-t border-charcoal-umber pt-6 text-xs text-soft-sand sm:flex-row sm:items-center">
+        <div className="mt-6 flex flex-col justify-between gap-4 border-t border-pure-white/15 pt-6 text-xs text-pure-white/65 sm:flex-row sm:items-center">
           <p>
             &copy; {CURRENT_YEAR} {PROFILE.brandName}. All rights reserved.
           </p>

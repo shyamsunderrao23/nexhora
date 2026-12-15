@@ -1,21 +1,18 @@
 @import "tailwindcss";
 
 /*
- * Strict Locked Color Palette
- * Disables default Tailwind colors so ONLY the 7 approved colors can be used.
+ * Strict Locked Color Palette (Black, White & Orange Only)
+ * Disables default Tailwind colors so ONLY Black, White, and Orange can be used.
  */
 @theme {
   --color-*: initial;
   --color-transparent: transparent;
   --color-current: currentColor;
 
+  --color-pure-black: #000000;
   --color-pure-white: #FFFFFF;
-  --color-warm-offwhite: #FFF9F2;
-  --color-civic-brown: #3E2723;
-  --color-charcoal-umber: #4E342E;
   --color-saffron-orange: #E65100;
   --color-warm-amber: #F57C00;
-  --color-soft-sand: #D7CCC8;
 
   --font-display: 'Anton', Impact, 'Arial Narrow', sans-serif;
   --font-sans: 'Inter', system-ui, -apple-system, sans-serif;
@@ -25,8 +22,8 @@
   html,
   body {
     scroll-behavior: smooth;
-    background-color: var(--color-warm-offwhite);
-    color: var(--color-charcoal-umber);
+    background-color: var(--color-pure-black);
+    color: var(--color-pure-white);
     -webkit-font-smoothing: antialiased;
     -moz-osx-font-smoothing: grayscale;
   }
@@ -37,7 +34,7 @@
   h4,
   h5,
   h6 {
-    color: var(--color-civic-brown);
+    color: var(--color-pure-white);
   }
 }
 

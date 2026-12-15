@@ -1,13 +1,10 @@
-# Locked Color Palette (Strict Usage Only)
+# Locked Color Palette (Black, White & Orange Only)
 
-Use **only** the following 7 colors across the entire portfolio website. Do not introduce any additional hex codes or default Tailwind color palettes.
+Use **only** the following colors across the entire portfolio website. Do not introduce brown, cream, beige, or default Tailwind color palettes.
 
 | Role | Color Name | Hex Code | Where to Use |
 | :--- | :--- | :--- | :--- |
-| **Website Background** | Warm Off-White | `#FFF9F2` | Entire website background, header, sidebar panels, and info banners |
-| **Card / Form Surface** | Pure White | `#FFFFFF` | Content cards, forms, and input surfaces |
-| **Primary Brand / Header** | Deep Civic Brown | `#3E2723` | Top navigation bar, footer, and primary headings |
-| **Secondary Text** | Charcoal Umber | `#4E342E` | Body text and form labels (high readability) |
-| **Primary Accent / CTA** | Civic Saffron Orange | `#E65100` | "Submit" buttons, active tabs, and notification badges |
-| **Hover / Highlight** | Warm Amber | `#F57C00` | Button hover states and subtle icon accents |
-| **Borders & Dividers** | Soft Sand | `#D7CCC8` | Input field borders, card outlines, and table dividers |
+| **Website Background** | Pure Black | `#000000` | Entire website background, dark section containers, and inverted button/card text |
+| **Text & Light Cards** | Pure White | `#FFFFFF` | Primary headings, body text, and crisp light content/form cards |
+| **Primary Accent / CTA** | Saffron Orange | `#E65100` | Primary display accents, CTA buttons, active tabs, and badges |
+| **Bright Orange Highlight** | Warm Amber | `#F57C00` | Hover states, second-line accents on black, and subtle highlights |

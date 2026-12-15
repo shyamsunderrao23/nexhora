@@ -8,8 +8,8 @@ function AnimatedTitle({
   as = 'h2',
   line1,
   line2,
-  className = 'font-display text-5xl leading-[0.96] tracking-wide text-civic-brown uppercase sm:text-6xl lg:text-[4.25rem]',
-  line2ClassName = 'text-saffron-orange',
+  className = 'font-display text-5xl leading-[0.96] tracking-wide text-pure-white uppercase sm:text-6xl lg:text-[4.25rem]',
+  line2ClassName = 'text-warm-amber',
 }) {
   const titleRef = useRef(null)
   const [visible, setVisible] = useState(false)

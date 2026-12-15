@@ -32,7 +32,7 @@ function ContactSection() {
   return (
     <section
       id="contact"
-      className="w-full scroll-mt-16 overflow-hidden bg-warm-offwhite pt-4 pb-16 lg:pb-24"
+      className="w-full scroll-mt-16 overflow-hidden bg-pure-black pt-4 pb-16 lg:pb-24"
     >
       {/* Top Scrolling Marquee Headline */}
       <div className="relative mb-6 overflow-hidden py-2 select-none" aria-hidden="true">
@@ -40,32 +40,32 @@ function ContactSection() {
           {Array.from({ length: 6 }).map((_, idx) => (
             <span
               key={idx}
-              className="font-display text-6xl leading-none tracking-wide text-civic-brown uppercase sm:text-7xl lg:text-8xl"
+              className="font-display text-6xl leading-none tracking-wide text-pure-white uppercase sm:text-7xl lg:text-8xl"
             >
               {CONTACT_DATA.marqueeLabel}
             </span>
           ))}
         </div>
 
-        {/* Soft edge fade masks matching Warm Off-White (#FFF9F2) */}
-        <div className="pointer-events-none absolute inset-y-0 left-0 w-16 bg-gradient-to-r from-warm-offwhite to-transparent sm:w-28" />
-        <div className="pointer-events-none absolute inset-y-0 right-0 w-16 bg-gradient-to-l from-warm-offwhite to-transparent sm:w-28" />
+        {/* Soft edge fade masks matching Pure Black (#000000) */}
+        <div className="pointer-events-none absolute inset-y-0 left-0 w-16 bg-gradient-to-r from-pure-black to-transparent sm:w-28" />
+        <div className="pointer-events-none absolute inset-y-0 right-0 w-16 bg-gradient-to-l from-pure-black to-transparent sm:w-28" />
       </div>
 
-      {/* Main Dark Contact Block (#3E2723 Deep Civic Brown) */}
+      {/* Main Contact Block (#000000 Black Frame) */}
       <div className="w-full px-3 sm:px-6">
-        <div className="relative overflow-hidden rounded-3xl bg-civic-brown p-6 text-pure-white sm:p-10 lg:p-14">
-          {/* Subtle Warm Accent Ambient Glow */}
+        <div className="relative overflow-hidden rounded-3xl border border-pure-white/20 bg-pure-black p-6 text-pure-white sm:p-10 lg:p-14">
+          {/* Subtle Orange Accent Ambient Glow */}
           <div
             aria-hidden="true"
-            className="pointer-events-none absolute -top-24 left-1/4 h-96 w-96 rounded-full bg-charcoal-umber/60 blur-3xl"
+            className="pointer-events-none absolute -top-24 left-1/4 h-96 w-96 rounded-full bg-saffron-orange/15 blur-3xl"
           />
 
           <div className="relative z-10 grid gap-10 lg:grid-cols-12 lg:items-center lg:gap-12">
             {/* Left Info & Team Squad Card */}
             <div className="flex flex-col justify-between gap-12 lg:col-span-6">
               <div className="space-y-6">
-                <p className="text-xs font-medium text-warm-offwhite">
+                <p className="text-xs font-medium text-warm-amber">
                   {CONTACT_DATA.eyebrow}
                 </p>
 
@@ -75,7 +75,7 @@ function ContactSection() {
                   className="font-display text-5xl leading-[0.96] tracking-wide text-pure-white uppercase sm:text-6xl lg:text-[4.25rem]"
                 />
 
-                <p className="max-w-sm text-sm leading-relaxed text-soft-sand">
+                <p className="max-w-sm text-sm leading-relaxed text-pure-white/75">
                   {CONTACT_DATA.subtitle}
                 </p>
 
@@ -95,7 +95,7 @@ function ContactSection() {
               </div>
 
               {/* Team Squad Floating Card */}
-              <div className="max-w-xs rounded-2xl border border-charcoal-umber bg-charcoal-umber p-5">
+              <div className="max-w-xs rounded-2xl border border-pure-white/20 bg-pure-white/5 p-5">
                 <div className="flex items-center gap-3.5">
                   <div className="flex items-center -space-x-2.5">
                     {ABOUT_DATA.team.map((member) => (
@@ -103,17 +103,17 @@ function ContactSection() {
                         key={member.name}
                         src={member.image}
                         alt={member.name}
-                        className="h-9 w-9 rounded-full border-2 border-civic-brown object-cover"
+                        className="h-9 w-9 rounded-full border-2 border-pure-black object-cover"
                       />
                     ))}
                   </div>
                   <div>
                     <p className="text-sm font-bold text-pure-white">{CONTACT_DATA.teamTitle}</p>
-                    <p className="text-xs text-soft-sand">{CONTACT_DATA.teamHandle}</p>
+                    <p className="text-xs text-pure-white/70">{CONTACT_DATA.teamHandle}</p>
                   </div>
                 </div>
 
-                <div className="mt-4 flex items-center gap-2 border-t border-civic-brown pt-3.5 text-xs font-medium text-warm-offwhite">
+                <div className="mt-4 flex items-center gap-2 border-t border-pure-white/15 pt-3.5 text-xs font-medium text-pure-white">
                   <span className="inline-block h-2 w-2 rounded-full bg-saffron-orange" />
                   <span>{CONTACT_DATA.availability}</span>
                 </div>
@@ -122,11 +122,11 @@ function ContactSection() {
 
             {/* Right Pure White Inquiry Card (#FFFFFF) */}
             <div className="lg:col-span-6">
-              <div className="rounded-3xl border border-soft-sand bg-pure-white p-6 text-civic-brown shadow-2xl sm:p-9">
+              <div className="rounded-3xl border border-pure-white bg-pure-white p-6 text-pure-black shadow-2xl sm:p-9">
                 {submitted && (
                   <div
                     role="status"
-                    className="mb-6 rounded-xl border border-saffron-orange bg-warm-offwhite p-4 text-sm font-medium text-civic-brown"
+                    className="mb-6 rounded-xl border border-saffron-orange bg-saffron-orange/10 p-4 text-sm font-medium text-pure-black"
                   >
                     Thank you! Your message has been received — we&apos;ll reply shortly.
                   </div>
@@ -136,7 +136,7 @@ function ContactSection() {
                   <div>
                     <label
                       htmlFor="contact-email"
-                      className="block text-xs font-semibold text-charcoal-umber"
+                      className="block text-xs font-semibold text-pure-black/75"
                     >
                       Your Email*
                     </label>
@@ -148,14 +148,14 @@ function ContactSection() {
                       value={formData.email}
                       onChange={handleChange}
                       placeholder="Enter your email"
-                      className="mt-1.5 w-full border-b border-soft-sand bg-pure-white py-2.5 text-sm text-civic-brown placeholder:text-charcoal-umber focus:border-saffron-orange focus:outline-none"
+                      className="mt-1.5 w-full border-b border-pure-black/20 bg-pure-white py-2.5 text-sm text-pure-black placeholder:text-pure-black/45 focus:border-saffron-orange focus:outline-none"
                     />
                   </div>
 
                   <div>
                     <label
                       htmlFor="contact-phone"
-                      className="block text-xs font-semibold text-charcoal-umber"
+                      className="block text-xs font-semibold text-pure-black/75"
                     >
                       Your Phone*
                     </label>
@@ -167,14 +167,14 @@ function ContactSection() {
                       value={formData.phone}
                       onChange={handleChange}
                       placeholder="Enter your phone number"
-                      className="mt-1.5 w-full border-b border-soft-sand bg-pure-white py-2.5 text-sm text-civic-brown placeholder:text-charcoal-umber focus:border-saffron-orange focus:outline-none"
+                      className="mt-1.5 w-full border-b border-pure-black/20 bg-pure-white py-2.5 text-sm text-pure-black placeholder:text-pure-black/45 focus:border-saffron-orange focus:outline-none"
                     />
                   </div>
 
                   <div>
                     <label
                       htmlFor="contact-message"
-                      className="block text-xs font-semibold text-charcoal-umber"
+                      className="block text-xs font-semibold text-pure-black/75"
                     >
                       Message
                     </label>
@@ -186,7 +186,7 @@ function ContactSection() {
                       value={formData.message}
                       onChange={handleChange}
                       placeholder="Tell us about your project"
-                      className="mt-1.5 w-full resize-y border-b border-soft-sand bg-pure-white py-2 text-sm text-civic-brown placeholder:text-charcoal-umber focus:border-saffron-orange focus:outline-none"
+                      className="mt-1.5 w-full resize-y border-b border-pure-black/20 bg-pure-white py-2 text-sm text-pure-black placeholder:text-pure-black/45 focus:border-saffron-orange focus:outline-none"
                     />
                   </div>
 

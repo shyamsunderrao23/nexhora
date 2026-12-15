@@ -10,7 +10,7 @@ function ServicesSection() {
   return (
     <section
       id="services"
-      className="w-full scroll-mt-16 bg-warm-offwhite px-3 pt-4 pb-16 sm:px-6 lg:pb-24"
+      className="w-full scroll-mt-16 bg-pure-black px-3 pt-4 pb-16 sm:px-6 lg:pb-24"
     >
       <div className="w-full space-y-8 pt-6">
         <EditorialSectionHeader
@@ -24,12 +24,12 @@ function ServicesSection() {
           {SERVICES_SHOWCASE_DATA.map((service) => (
             <article
               key={service.number}
-              className="group rounded-3xl border border-soft-sand bg-pure-white p-6 transition-colors hover:border-warm-amber sm:p-8 lg:p-10"
+              className="group rounded-3xl border border-pure-white bg-pure-white p-6 transition-colors hover:border-saffron-orange sm:p-8 lg:p-10"
             >
               <div className="grid gap-6 lg:grid-cols-12 lg:items-start">
                 {/* Large Left Index Number */}
                 <div className="lg:col-span-3">
-                  <span className="font-display block text-6xl leading-none tracking-tight text-civic-brown transition-colors group-hover:text-saffron-orange sm:text-7xl">
+                  <span className="font-display block text-6xl leading-none tracking-tight text-pure-black transition-colors group-hover:text-saffron-orange sm:text-7xl">
                     {service.number}
                   </span>
                 </div>
@@ -37,7 +37,7 @@ function ServicesSection() {
                 {/* Right Content */}
                 <div className="space-y-6 lg:col-span-9">
                   <div className="space-y-3">
-                    <h2 className="text-2xl font-semibold tracking-tight text-civic-brown sm:text-3xl">
+                    <h2 className="text-2xl font-semibold tracking-tight text-pure-black sm:text-3xl">
                       {service.title}
                     </h2>
 
@@ -45,7 +45,7 @@ function ServicesSection() {
                       {service.tags.map((tag) => (
                         <span
                           key={tag}
-                          className="rounded-full border border-soft-sand bg-warm-offwhite px-3.5 py-1 text-xs font-medium text-charcoal-umber"
+                          className="rounded-full border border-pure-black/15 bg-pure-black/5 px-3.5 py-1 text-xs font-medium text-pure-black/80"
                         >
                           {tag}
                         </span>
@@ -55,7 +55,7 @@ function ServicesSection() {
 
                   {/* Preview Media + Description & CTA */}
                   <div className="grid gap-6 md:grid-cols-12 md:items-stretch">
-                    <div className="overflow-hidden rounded-2xl border border-soft-sand bg-civic-brown md:col-span-7">
+                    <div className="overflow-hidden rounded-2xl border border-pure-black/15 bg-pure-black md:col-span-7">
                       <img
                         src={service.image}
                         alt={service.title}
@@ -64,7 +64,7 @@ function ServicesSection() {
                     </div>
 
                     <div className="flex flex-col justify-between gap-6 md:col-span-5">
-                      <p className="text-sm leading-relaxed text-charcoal-umber sm:text-base">
+                      <p className="text-sm leading-relaxed text-pure-black/80 sm:text-base">
                         {service.description}
                       </p>
 

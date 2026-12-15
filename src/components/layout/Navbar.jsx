@@ -64,7 +64,7 @@ function Navbar() {
 
   return (
     <>
-      <header className="sticky top-0 z-40 bg-warm-offwhite text-civic-brown">
+      <header className="sticky top-0 z-40 bg-pure-black text-pure-white">
         <div className="flex w-full items-center justify-between px-4 py-3 sm:px-6">
           <a
             href="#home"
@@ -76,7 +76,7 @@ function Navbar() {
             className="inline-flex items-center transition-opacity hover:opacity-85"
           >
             <img
-              src="/images/nexhora-logo-light.png"
+              src="/images/nexhora-logo.png"
               alt="Nexhora — Where Creativity Meets Vision"
               className="h-12 w-auto sm:h-16"
             />
@@ -91,8 +91,8 @@ function Navbar() {
             aria-label="Open navigation menu"
             className="group flex h-10 w-10 flex-col items-end justify-center gap-1.5 rounded-lg p-2 transition-colors hover:bg-saffron-orange cursor-pointer"
           >
-            <span className="block h-0.5 w-6 bg-civic-brown transition-all duration-300 group-hover:w-6 group-hover:bg-pure-white" />
-            <span className="block h-0.5 w-6 bg-civic-brown transition-all duration-300 group-hover:w-4 group-hover:bg-pure-white" />
+            <span className="block h-0.5 w-6 bg-pure-white transition-all duration-300 group-hover:w-6 group-hover:bg-pure-white" />
+            <span className="block h-0.5 w-6 bg-pure-white transition-all duration-300 group-hover:w-4 group-hover:bg-pure-white" />
           </button>
         </div>
       </header>
@@ -105,7 +105,7 @@ function Navbar() {
           transitionDelay: menuOpen ? '0ms' : '900ms',
           transitionDuration: menuOpen ? '900ms' : '750ms',
         }}
-        className={`fixed inset-0 z-50 bg-civic-brown/45 transition-opacity ease-out ${
+        className={`fixed inset-0 z-50 bg-pure-black/75 transition-opacity ease-out ${
           menuOpen ? 'opacity-100' : 'pointer-events-none opacity-0'
         }`}
       />
@@ -124,7 +124,7 @@ function Navbar() {
           transitionTimingFunction: 'cubic-bezier(0.4, 0, 0.2, 1)',
           transitionDelay: menuOpen ? '0ms' : '820ms',
         }}
-        className={`fixed top-3 right-3 bottom-3 z-50 flex w-[calc(100vw-1.5rem)] max-w-xl flex-col overflow-hidden rounded-2xl border border-soft-sand bg-warm-offwhite p-6 shadow-2xl sm:top-4 sm:right-5 sm:bottom-4 sm:p-8 ${
+        className={`fixed top-3 right-3 bottom-3 z-50 flex w-[calc(100vw-1.5rem)] max-w-xl flex-col overflow-hidden rounded-2xl border border-pure-white/20 bg-pure-black p-6 shadow-2xl sm:top-4 sm:right-5 sm:bottom-4 sm:p-8 ${
           menuOpen ? '' : 'pointer-events-none'
         }`}
       >
@@ -134,7 +134,7 @@ function Navbar() {
           tabIndex={menuOpen ? 0 : -1}
           aria-label="Close navigation menu"
           style={{ transitionDelay: menuOpen ? '400ms' : '580ms' }}
-          className={`absolute top-4 right-4 z-10 inline-flex h-10 w-10 items-center justify-center rounded-lg text-charcoal-umber transition-all duration-500 hover:bg-pure-white hover:text-saffron-orange sm:top-5 sm:right-5 cursor-pointer ${
+          className={`absolute top-4 right-4 z-10 inline-flex h-10 w-10 items-center justify-center rounded-lg text-pure-white transition-all duration-500 hover:bg-pure-white/10 hover:text-warm-amber sm:top-5 sm:right-5 cursor-pointer ${
             menuOpen ? 'rotate-0 opacity-100' : 'rotate-90 opacity-0'
           }`}
         >
@@ -179,8 +179,8 @@ function Navbar() {
                     }}
                     className={`font-display inline-block text-[clamp(2.75rem,min(13.5svh,14vw),6.75rem)] leading-[0.88] tracking-tight uppercase transition-transform duration-300 hover:translate-x-3 ${
                       isActive
-                        ? 'text-saffron-orange'
-                        : 'text-civic-brown hover:text-warm-amber'
+                        ? 'text-warm-amber'
+                        : 'text-pure-white hover:text-warm-amber'
                     }`}
                   >
                     {item.label}

@@ -15,7 +15,7 @@ function FaqSection() {
   return (
     <section
       id="faqs"
-      className="w-full scroll-mt-16 bg-warm-offwhite px-3 pt-4 pb-16 sm:px-6 lg:pb-24"
+      className="w-full scroll-mt-16 bg-pure-black px-3 pt-4 pb-16 sm:px-6 lg:pb-24"
     >
       <div className="grid gap-10 lg:grid-cols-12 lg:items-start">
         {/* Left Heading */}
@@ -27,7 +27,7 @@ function FaqSection() {
         </div>
 
         {/* Right Accordion List */}
-        <div className="divide-y divide-soft-sand border-b border-soft-sand lg:col-span-7">
+        <div className="divide-y divide-pure-white/20 border-b border-pure-white/20 lg:col-span-7">
           {FAQS_DATA.items.map((item, index) => {
             const isOpen = openIndex === index
 
@@ -42,8 +42,8 @@ function FaqSection() {
                   <span
                     className={`text-base font-medium transition-colors sm:text-lg ${
                       isOpen
-                        ? 'text-saffron-orange'
-                        : 'text-civic-brown group-hover:text-saffron-orange'
+                        ? 'text-warm-amber'
+                        : 'text-pure-white group-hover:text-warm-amber'
                     }`}
                   >
                     {item.question}
@@ -53,8 +53,8 @@ function FaqSection() {
                     aria-hidden="true"
                     className={`inline-flex h-6 w-6 shrink-0 items-center justify-center text-xl leading-none font-normal transition-transform duration-300 ${
                       isOpen
-                        ? 'rotate-45 text-saffron-orange'
-                        : 'text-civic-brown group-hover:text-saffron-orange'
+                        ? 'rotate-45 text-warm-amber'
+                        : 'text-pure-white group-hover:text-warm-amber'
                     }`}
                   >
                     +
@@ -67,7 +67,7 @@ function FaqSection() {
                   }`}
                 >
                   <div className="overflow-hidden">
-                    <p className="max-w-2xl text-sm leading-relaxed text-charcoal-umber">
+                    <p className="max-w-2xl text-sm leading-relaxed text-pure-white/75">
                       {item.answer}
                     </p>
                   </div>

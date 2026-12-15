@@ -3,11 +3,16 @@ import { ArrowUpRightIcon } from './Icons'
 
 const VARIANT_STYLES = {
   dark: {
-    button: 'bg-civic-brown text-pure-white hover:bg-saffron-orange',
-    badge: 'bg-pure-white text-civic-brown group-hover:text-saffron-orange',
+    button: 'bg-pure-black text-pure-white hover:bg-saffron-orange',
+    badge: 'bg-pure-white text-pure-black group-hover:text-saffron-orange',
+  },
+  light: {
+    button: 'bg-pure-white text-pure-black hover:bg-saffron-orange hover:text-pure-white',
+    badge:
+      'bg-pure-black text-pure-white group-hover:bg-pure-white group-hover:text-saffron-orange',
   },
   accent: {
-    button: 'bg-saffron-orange text-pure-white hover:bg-pure-white hover:text-civic-brown',
+    button: 'bg-saffron-orange text-pure-white hover:bg-pure-white hover:text-pure-black',
     badge:
       'bg-pure-white text-saffron-orange group-hover:bg-saffron-orange group-hover:text-pure-white',
   },
@@ -15,8 +20,9 @@ const VARIANT_STYLES = {
 
 const VARIANT_ALIASES = {
   dark: VARIANT_STYLES.dark,
+  light: VARIANT_STYLES.light,
   primary: VARIANT_STYLES.dark,
-  secondary: VARIANT_STYLES.dark,
+  secondary: VARIANT_STYLES.light,
   accent: VARIANT_STYLES.accent,
 }
 
